@@ -1,17 +1,28 @@
-# meu_primeiro_app
+widgets -> São os componentes
+statelees ->NÃO tratam estado -> Se usa por exemplo em uma page que exibe textos pois os textos nao mudam o estado
+statefull -> trata Estado
 
-A new Flutter project.
+------------------------------------------
+            COMANDOS
 
-## Getting Started
+-flutter doctor ->Busca na maquina e verifica se todas as requisisoes estao instaladas
 
-This project is a starting point for a Flutter application.
+-flutter create-> Cria o projeto
 
-A few resources to get you started if this is your first Flutter project:
+-flutter devices -> verifica todos os disposivos disponiveis para rodar o projeto
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+-flutter run -d + id do dispositivo(chrome ou edge por ai vai) -> Roda o projeto
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+-flutter analyze ->   verifica se esta tudo certo com o projeto
+
+-flutter build apk -> 
+
+-flutter channel -> Alterar sobre os canais
+
+-flutter clean -> limpa uma serie de caches que nossa aplicação tem, e tira bugs
+
+flutter instal -> faz a instalação diretamente no dispositivo
+
+flutter pub get -> busca as dependencias e prepara a aplicação(geralmente se usa após o clean)
+
+flutter test -> Utilizado para testar aplicações
